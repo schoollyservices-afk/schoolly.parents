@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Highgate Academy - Notice Board</title>
+    <link rel="stylesheet" href="notice.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;1,600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="dashboard-container">
+        <aside class="sidebar">
+            <div class="brand">
+                <div class="est-text">EST. 1887</div>
+                <div class="brand-text">
+                    <h1>DREAMZ</h1>
+                    <h1 class="brand-accent">PUBLIC SCHOOL</h1>
+                </div>
+                <div class="portal-label">PARENT PORTAL</div>
+            </div>
+
+            <nav class="nav-menu">
+                <a href="Dashboard.html" class="nav-item">
+                    <span class="icon">⊞</span> Dashboard
+                </a>
+                <a href="faculty.html" class="nav-item">
+                    <span class="icon">🎓</span> Faculty
+                </a>
+                <a href="tutor.html" class="nav-item">
+                    <span class="icon">👥</span> Private Tutoring
+                </a>
+                <a href="notice.html" class="nav-item active">
+                    <span class="icon">🔔</span> Notices
+                </a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="user-info">
+                    <span class="signed-in-label">SIGNED IN AS</span>
+                    <strong>Eleanor Thornton</strong>
+                    <span>parent1@school.edu</span>
+                </div>
+                <button class="btn-signout">
+                    <span>↪</span> Sign out
+                </button>
+            </div>
+        </aside>
+
+        <main class="main-content">
+            <div class="content-wrapper">
+                
+                <div class="welcome-section feed-header-flex">
+                    <div>
+                        <span class="section-kicker">THE NOTICE BOARD</span>
+                        <h1 class="serif-heading">Live school announcements</h1>
+                        <p class="welcome-subtext">Every notice the school publishes streams here instantly via a live connection to the portal.</p>
+                    </div>
+                    <div class="live-indicator-box">
+                        <span class="pulse-dot"></span> LIVE
+                    </div>
+                </div>
+
+                <div class="live-feed-container">
+                    
+                    <div class="feed-card">
+                        <div class="feed-meta">
+                            <span class="subject-tag">GENERAL</span>
+                        </div>
+                        <h3 class="feed-title">TEST_WS_NOTICE</h3>
+                        <p class="feed-body">websocket broadcast test</p>
+                        <div class="feed-footer">
+                            <span class="feed-author">School Administrator</span>
+                            <span class="feed-date">21/4/2026, 11:48:34 pm</span>
+                        </div>
+                    </div>
+
+                    <div class="feed-card">
+                        <div class="feed-meta">
+                            <span class="subject-tag">GENERAL</span>
+                        </div>
+                        <h3 class="feed-title">TEST_WS_NOTICE</h3>
+                        <p class="feed-body">websocket broadcast test</p>
+                        <div class="feed-footer">
+                            <span class="feed-author">School Administrator</span>
+                            <span class="feed-date">21/4/2026, 11:48:06 pm</span>
+                        </div>
+                    </div>
+
+                    <div class="feed-card">
+                        <div class="feed-meta">
+                            <span class="subject-tag tag-urgent">URGENT</span>
+                        </div>
+                        <h3 class="feed-title">Urgent: Bus Route B-4 delay</h3>
+                        <p class="feed-body">Route B-4 is delayed by 20 minutes due to road works. Parents please plan pickup accordingly.</p>
+                        <div class="feed-footer">
+                            <span class="feed-author">School Administrator</span>
+                            <span class="feed-date">21/4/2026, 7:40:57 pm</span>
+                        </div>
+                    </div>
+
+                    <div class="feed-card">
+                        <div class="feed-meta">
+                            <span class="subject-tag">ACADEMIC</span>
+                        </div>
+                        <h3 class="feed-title">Term 2 Parent-Teacher Meet</h3>
+                        <p class="feed-body">Dear Parents, the Term 2 PTM is scheduled for next Saturday in the Main Auditorium. Individual slots will be shared via the portal.</p>
+                        <div class="feed-footer">
+                            <span class="feed-author">School Administrator</span>
+                            <span class="feed-date">20/4/2026, 11:40:57 pm</span>
+                        </div>
+                    </div>
+
+                    <div class="feed-card">
+                        <div class="feed-meta">
+                            <span class="subject-tag">EVENT</span>
+                        </div>
+                        <h3 class="feed-title">Inter-House Quiz Winners</h3>
+                        <p class="feed-body">Congratulations to Hawthorne House for winning the Inter-House Quiz. Full scoreboard on the dashboard.</p>
+                        <div class="feed-footer">
+                            <span class="feed-author">School Administrator</span>
+                            <span class="feed-date">18/4/2026, 11:40:57 pm</span>
+                        </div>
+                    </div>
+
+                    <div class="feed-card">
+                        <div class="feed-meta">
+                            <span class="subject-tag">GENERAL</span>
+                        </div>
+                        <h3 class="feed-title">Holiday - Founders Day</h3>
+                        <p class="feed-body">The school will remain closed on Friday for Founders Day. Boarding residents should refer to the weekend schedule.</p>
+                        <div class="feed-footer">
+                            <span class="feed-author">School Administrator</span>
+                            <span class="feed-date">15/4/2026, 11:40:57 pm</span>
+                        </div>
+                    </div>
+
+                </div>
+
+                <footer class="portal-footer">
+                    &copy; Highgate Academy · A boarding tradition since 1887
+                </footer>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>

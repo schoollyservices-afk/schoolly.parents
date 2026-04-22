@@ -1,0 +1,453 @@
+/* --- Global Styles & Fonts --- */
+:root {
+    --hg-navy: #0A1128; /* Deep highgate navy */
+    --hg-navy-active: #152040; /* Slightly lighter navy for active states */
+    --hg-gold: #D4813E; /* Highgate gold accent */
+    --bg-main: #F4F5F7; /* Soft grey background */
+    --text-main: #1E293B;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+    
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-sans);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* --- Sidebar (Highgate Theme) --- */
+.sidebar {
+    width: 260px;
+    background-color: var(--hg-navy);
+    color: #94A3B8;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 0;
+    flex-shrink: 0;
+}
+
+.brand {
+    padding: 0 32px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.est-text {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    color: #94A3B8;
+    margin-bottom: 8px;
+}
+
+.brand-text h1 {
+    font-family: var(--font-serif);
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.brand-text .brand-accent {
+    color: var(--hg-gold);
+    font-style: italic;
+    margin-bottom: 16px;
+}
+
+.portal-label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #94A3B8;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #CBD5E1;
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+.nav-item:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Specific Active State from Screenshot */
+.nav-item.active {
+    background-color: var(--hg-navy-active);
+    color: white;
+    border-left: 3px solid var(--hg-gold);
+}
+
+.sidebar-footer {
+    padding: 24px 32px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.signed-in-label {
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    color: #64748B;
+    margin-bottom: 6px;
+}
+
+.user-info strong {
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+.user-info span {
+    font-size: 0.8rem;
+    color: #94A3B8;
+}
+
+.btn-signout {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    color: #CBD5E1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+    padding: 0;
+}
+
+.btn-signout:hover {
+    color: white;
+}
+
+/* --- Main Content Layout --- */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.content-wrapper {
+    padding: 40px 60px;
+    max-width: 1000px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* --- Typography --- */
+.serif-heading {
+    font-family: var(--font-serif);
+    color: var(--text-main);
+    font-weight: 400;
+}
+
+.serif-heading.small {
+    font-size: 1.8rem;
+    margin-bottom: 24px;
+}
+
+.school-title {
+    font-family: var(--font-serif);
+    text-align: center;
+    font-weight: 400;
+    font-size: 1.4rem;
+    color: var(--text-main);
+    margin-bottom: 40px;
+    padding-bottom: 20px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+/* --- Welcome Section --- */
+.welcome-section {
+    margin-bottom: 48px;
+}
+
+.section-kicker {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.welcome-section h1 {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.welcome-subtext {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 600px;
+}
+
+/* --- Student Cards --- */
+.student-cards-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    margin-bottom: 60px;
+}
+
+.student-card {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+}
+
+.grade-label {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 12px;
+}
+
+.student-name {
+    font-family: var(--font-serif);
+    font-size: 1.6rem;
+    font-weight: 400;
+    margin-bottom: 4px;
+}
+
+.admission-no {
+    font-size: 0.85rem;
+    color: var(--text-muted);
+    display: block;
+    margin-bottom: 32px;
+}
+
+.stats-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 32px;
+}
+
+.stats-table th {
+    text-align: left;
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    font-weight: 500;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.stats-table td {
+    padding-top: 16px;
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: var(--text-main);
+}
+
+.card-link {
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+    margin-top: auto;
+}
+
+/* --- Section Containers --- */
+.section-container {
+    margin-bottom: 60px;
+}
+
+.section-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 24px;
+}
+
+.live-indicator {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+    display: flex;
+    align-items: center;
+    gap: 6px;
+}
+
+.live-indicator .dot {
+    width: 6px;
+    height: 6px;
+    background-color: #10B981;
+    border-radius: 50%;
+}
+
+/* --- Notices List --- */
+.notices-list {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    margin-bottom: 20px;
+}
+
+.notice-item {
+    padding: 24px 32px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.notice-item:last-child {
+    border-bottom: none;
+}
+
+.notice-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.tag {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    border: 1px solid var(--border-color);
+    padding: 4px 10px;
+    border-radius: 2px;
+}
+
+.tag-urgent {
+    color: #DC2626;
+    border-color: rgba(220, 38, 38, 0.3);
+    background-color: rgba(220, 38, 38, 0.05);
+}
+
+.date {
+    font-size: 0.75rem;
+    letter-spacing: 1px;
+    color: var(--text-muted);
+}
+
+.notice-title {
+    font-size: 1.1rem;
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--text-main);
+}
+
+.notice-desc {
+    font-size: 0.95rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+}
+
+.view-all-link {
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    color: var(--text-main);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* --- Schedule Card --- */
+.schedule-card {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    padding: 32px;
+}
+
+.schedule-label {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: var(--text-muted);
+    margin-bottom: 24px;
+}
+
+.schedule-item {
+    display: flex;
+    justify-content: space-between;
+    padding: 16px 0;
+    border-bottom: 1px solid var(--border-color);
+    font-size: 0.95rem;
+    color: var(--text-main);
+}
+
+.schedule-item:last-child {
+    border-bottom: none;
+    padding-bottom: 0;
+}
+
+.days-left {
+    color: var(--text-muted);
+    font-size: 0.85rem;
+}
+
+/* --- Tutoring Banner --- */
+.tutoring-banner {
+    background-color: var(--hg-navy);
+    padding: 48px;
+    color: white;
+    margin-bottom: 40px;
+}
+
+.banner-label {
+    font-size: 0.7rem;
+    letter-spacing: 1.5px;
+    color: #94A3B8;
+    display: block;
+    margin-bottom: 16px;
+}
+
+.banner-title {
+    color: white;
+    font-size: 2rem;
+    margin-bottom: 32px;
+}
+
+.banner-link {
+    font-size: 0.8rem;
+    letter-spacing: 1.5px;
+    color: var(--hg-gold);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+/* --- Footer --- */
+.portal-footer {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-align: left;
+    padding-top: 20px;
+    margin-bottom: 40px;
+}

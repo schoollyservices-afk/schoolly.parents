@@ -1,0 +1,321 @@
+/* --- Global Styles & Fonts --- */
+:root {
+    --hg-navy: #0A1128; /* Deep highgate navy */
+    --hg-navy-active: #152040; /* Slightly lighter navy for active states */
+    --hg-gold: #D4813E; /* Highgate gold accent */
+    --bg-main: #F4F5F7; /* Soft grey background */
+    --text-main: #1E293B;
+    --text-muted: #64748B;
+    --border-color: #E2E8F0;
+    
+    --font-sans: 'Inter', sans-serif;
+    --font-serif: 'Playfair Display', serif;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: var(--font-sans);
+}
+
+body {
+    background-color: var(--bg-main);
+    color: var(--text-main);
+    height: 100vh;
+    overflow: hidden;
+}
+
+.dashboard-container {
+    display: flex;
+    height: 100vh;
+}
+
+/* --- Sidebar (Highgate Theme) --- */
+.sidebar {
+    width: 260px;
+    background-color: var(--hg-navy);
+    color: #94A3B8;
+    display: flex;
+    flex-direction: column;
+    padding: 32px 0;
+    flex-shrink: 0;
+}
+
+.brand {
+    padding: 0 32px;
+    margin-bottom: 40px;
+    display: flex;
+    flex-direction: column;
+}
+
+.est-text {
+    font-size: 0.65rem;
+    letter-spacing: 2px;
+    color: #94A3B8;
+    margin-bottom: 8px;
+}
+
+.brand-text h1 {
+    font-family: var(--font-serif);
+    color: white;
+    font-size: 1.8rem;
+    font-weight: 400;
+    line-height: 1.1;
+}
+
+.brand-text .brand-accent {
+    color: var(--hg-gold);
+    font-style: italic;
+    margin-bottom: 16px;
+}
+
+.portal-label {
+    font-size: 0.7rem;
+    letter-spacing: 2px;
+    color: #94A3B8;
+}
+
+.nav-menu {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.nav-item {
+    text-decoration: none;
+    color: #CBD5E1;
+    padding: 14px 32px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+    border-left: 3px solid transparent;
+}
+
+.nav-item:hover {
+    color: white;
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+.nav-item.active {
+    background-color: var(--hg-navy-active);
+    color: white;
+    border-left: 3px solid var(--hg-gold);
+}
+
+.sidebar-footer {
+    padding: 24px 32px 0;
+    border-top: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.user-info {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 20px;
+}
+
+.signed-in-label {
+    font-size: 0.65rem;
+    letter-spacing: 1.5px;
+    color: #64748B;
+    margin-bottom: 6px;
+}
+
+.user-info strong {
+    color: white;
+    font-size: 0.95rem;
+    font-weight: 500;
+    margin-bottom: 2px;
+}
+
+.user-info span {
+    font-size: 0.8rem;
+    color: #94A3B8;
+}
+
+.btn-signout {
+    width: 100%;
+    background-color: transparent;
+    border: none;
+    color: #CBD5E1;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.9rem;
+    transition: color 0.2s;
+    padding: 0;
+}
+
+.btn-signout:hover {
+    color: white;
+}
+
+/* --- Main Content Layout --- */
+.main-content {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    overflow-y: auto;
+}
+
+.content-wrapper {
+    padding: 40px 60px;
+    max-width: 1100px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+/* --- Typography --- */
+.serif-heading {
+    font-family: var(--font-serif);
+    color: var(--text-main);
+    font-weight: 400;
+}
+
+/* --- Welcome Section --- */
+.welcome-section {
+    margin-bottom: 40px;
+}
+
+.section-kicker {
+    display: block;
+    font-size: 0.75rem;
+    letter-spacing: 2px;
+    color: var(--text-muted);
+    margin-bottom: 16px;
+}
+
+.welcome-section h1 {
+    font-size: 3rem;
+    margin-bottom: 16px;
+}
+
+.welcome-subtext {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    max-width: 650px;
+}
+
+/* --- Footer --- */
+.portal-footer {
+    font-size: 0.8rem;
+    color: var(--text-muted);
+    text-align: left;
+    padding-top: 20px;
+    margin-bottom: 40px;
+    margin-top: 60px;
+}
+
+/* --- Reusable Components --- */
+.subject-tag {
+    font-size: 0.7rem;
+    letter-spacing: 1px;
+    color: var(--hg-navy);
+    background-color: white;
+    border: 1px solid var(--border-color);
+    padding: 4px 10px;
+    text-transform: uppercase;
+    font-weight: 500;
+    display: inline-block;
+}
+
+.tag-urgent {
+    color: #DC2626;
+    border-color: rgba(220, 38, 38, 0.3);
+    background-color: rgba(220, 38, 38, 0.05);
+}
+
+/* =========================================
+   LIVE NOTICE BOARD STYLES
+   ========================================= */
+
+.feed-header-flex {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.live-indicator-box {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background-color: rgba(16, 185, 129, 0.1);
+    color: #10B981;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    border: 1px solid rgba(16, 185, 129, 0.3);
+}
+
+.pulse-dot {
+    width: 8px;
+    height: 8px;
+    background-color: #10B981;
+    border-radius: 50%;
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0.4); }
+    70% { box-shadow: 0 0 0 6px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+}
+
+.live-feed-container {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.feed-card {
+    background-color: white;
+    border: 1px solid var(--border-color);
+    padding: 32px;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.2s;
+}
+
+.feed-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.feed-meta {
+    margin-bottom: 16px;
+}
+
+.feed-title {
+    font-size: 1.25rem;
+    color: var(--text-main);
+    font-weight: 600;
+    margin-bottom: 12px;
+}
+
+.feed-body {
+    font-size: 1rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+    margin-bottom: 24px;
+    max-width: 850px;
+}
+
+.feed-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid var(--bg-main);
+    padding-top: 16px;
+    font-size: 0.85rem;
+    color: #94A3B8;
+}
+
+.feed-author {
+    font-weight: 500;
+    color: var(--text-main);
+}
